@@ -61,7 +61,7 @@ TARGET_SCREEN_DENSITY := 320
 TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/configs/config.fs
 
 # Init
-TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):init_xiaomi_flame
+$(call soong_config_set,libinit,vendor_init_lib,//$(DEVICE_PATH):init_xiaomi_flame)
 
 # Kernel
 BOARD_KERNEL_BASE := 0x00000000
