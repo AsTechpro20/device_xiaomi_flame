@@ -9,7 +9,7 @@ DEVICE_PATH := device/xiaomi/flame
 TARGET_SCREEN_DENSITY := 320
 
 # Init
-TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):init_xiaomi_flame
+$(call soong_config_set,libinit,vendor_init_lib,//$(DEVICE_PATH):init_xiaomi_flame)
 
 # Partitions
 BOARD_DTBOIMG_PARTITION_SIZE := 24117248
