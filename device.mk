@@ -7,9 +7,19 @@
 BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 34
 
+# Audio
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/audio/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_ravelin/audio_effects_config.xml
+
 # Boot animation
 TARGET_SCREEN_HEIGHT := 1640
 TARGET_SCREEN_WIDTH := 720
+
+# Dolby
+$(call inherit-product, $(LOCAL_PATH)/dolby/dolby.mk)
+
+PRODUCT_PACKAGES += \
+    DolbyAtmos
 
 # Overlay
 PRODUCT_PACKAGES += \

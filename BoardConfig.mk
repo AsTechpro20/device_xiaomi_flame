@@ -19,8 +19,14 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 # Recovery
 TARGET_RECOVERY_FSTAB := device/xiaomi/sm4450-common/rootdir/etc/fstab.default
 
+# Sepolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
 # VINTF
 DEVICE_MANIFEST_RAVELIN_FILES += device/xiaomi/sm4450-common/vintf/manifest_dsds.xml
+
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    $(DEVICE_PATH)/vintf/compatibility_matrix.device.xml
 
 # Vendor security patch
 VENDOR_SECURITY_PATCH := 2026-09-05
