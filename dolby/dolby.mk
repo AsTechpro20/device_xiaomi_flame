@@ -18,6 +18,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     dms-service.xml \
     libaudio_aidl_conversion_common_ndk_prebuilt \
+    libaudioeffecthal.qti.dolby \
     libcodec2_soft_ac4dec \
     libcodec2_soft_ddpdec \
     libcodec2_store_dolby \
