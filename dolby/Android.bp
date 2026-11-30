@@ -20,11 +20,7 @@ prebuilt_etc_xml {
 }
 
 cc_prebuilt_library_shared {
-    name: "libaudioeffecthal.qti.dolby",
-    stem: "libaudioeffecthal.qti",
-    overrides: [
-        "libaudioeffecthal.qti",
-    ],
+    name: "libaudioeffecthal.dolby",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -32,7 +28,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/libaudioeffecthal.qti.so",
+                "proprietary/vendor/lib64/hw/libaudioeffecthal.dolby.so",
             ],
         },
     },
