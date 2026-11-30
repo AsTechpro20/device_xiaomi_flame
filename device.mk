@@ -40,10 +40,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/init.flame.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.flame.rc
 
-# System properties
-PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/properties/sku/,$(TARGET_COPY_OUT_ODM)/etc)
-
 # Inherit from xiaomi sm4450-common
 $(call inherit-product, device/xiaomi/sm4450-common/common.mk)
 
