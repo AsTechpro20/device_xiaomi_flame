@@ -19,7 +19,7 @@ TARGET_SCREEN_WIDTH := 720
 $(call inherit-product, $(LOCAL_PATH)/dolby/dolby.mk)
 
 PRODUCT_PACKAGES += \
-    DolbyAtmos
+    LunarisDolby
 
 # Overlay
 PRODUCT_PACKAGES += \
