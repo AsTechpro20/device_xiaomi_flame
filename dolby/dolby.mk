@@ -28,7 +28,7 @@ PRODUCT_PACKAGES += \
     libdlbpreg \
     libdlbvolaidl \
     libdmshal \
-    libhwdapaidl \
+    libswdapaidl \
     libswgamedapaidl \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.dms.service \
